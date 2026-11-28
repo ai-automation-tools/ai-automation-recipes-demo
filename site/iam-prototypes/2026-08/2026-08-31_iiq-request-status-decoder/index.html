@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IIQ Request Status Decoder</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <span class="brand-mark">&#9673;</span>
+    <div>
+      <h1>Request Status Decoder</h1>
+      <p class="subtitle">Plain-English triage for SailPoint IdentityIQ access requests</p>
+    </div>
+  </div>
+  <div class="topbar-stats" id="topbarStats"></div>
+</header>
+
+<main class="layout">
+  <section class="request-list-panel">
+    <div class="list-controls">
+      <input type="search" id="searchBox" placeholder="Search request ID, name, or app&hellip;">
+      <div class="filter-chips" id="filterChips">
+        <button class="chip active" data-filter="all">All</button>
+        <button class="chip" data-filter="in-progress">In Progress</button>
+        <button class="chip" data-filter="escalate">Needs Escalation</button>
+        <button class="chip" data-filter="false-failure">False Failure</button>
+        <button class="chip" data-filter="done">Done</button>
+      </div>
+    </div>
+    <ul class="request-list" id="requestList"></ul>
+  </section>
+
+  <section class="detail-panel" id="detailPanel">
+    <div class="detail-empty" id="detailEmpty">
+      <p>Select a request to see its decoded status.</p>
+    </div>
+    <div class="detail-content" id="detailContent" hidden>
+      <div class="detail-header">
+        <div>
+          <h2 id="detailTitle"></h2>
+          <p class="detail-sub" id="detailSub"></p>
+        </div>
+      </div>
+
+      <div class="status-banner" id="statusBanner">
+        <strong id="statusHeadline"></strong>
+        <p id="statusExplanation"></p>
+        <p class="status-action" id="statusAction"></p>
+      </div>
+
+      <h3 class="section-label">Raw IdentityIQ fields</h3>
+      <table class="kv-table" id="rawFieldsTable"></table>
+    </div>
+  </section>
+</main>
+
+<footer class="app-footer">
+  <p>
+    Demo data only &mdash; not connected to a live IdentityIQ instance. Status field names follow
+    the IIQ Lifecycle Manager "Track My Access Requests" documentation; the false-failure /
+    verification-timeout logic follows a documented IdentityIQ verification-phase issue. See the
+    project README for sources.
+  </p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

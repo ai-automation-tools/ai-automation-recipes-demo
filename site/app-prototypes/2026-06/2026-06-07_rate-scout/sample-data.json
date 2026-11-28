@@ -1,0 +1,208 @@
+{
+  "platforms": [
+    {
+      "id": "youtube",
+      "name": "YouTube",
+      "icon": "▶",
+      "deliverables": [
+        { "id": "integration", "label": "Dedicated Video", "baseCPM": 22 },
+        { "id": "mid-roll", "label": "Mid-Roll Integration (60s)", "baseCPM": 14 },
+        { "id": "shorts", "label": "YouTube Short", "baseCPM": 6 }
+      ]
+    },
+    {
+      "id": "instagram",
+      "name": "Instagram",
+      "icon": "📷",
+      "deliverables": [
+        { "id": "reel", "label": "Reel (30-60s)", "baseCPM": 12 },
+        { "id": "static-post", "label": "Static Feed Post", "baseCPM": 8 },
+        { "id": "story", "label": "Story Set (3 frames)", "baseCPM": 5 }
+      ]
+    },
+    {
+      "id": "tiktok",
+      "name": "TikTok",
+      "icon": "🎵",
+      "deliverables": [
+        { "id": "video", "label": "Branded Video (30-60s)", "baseCPM": 10 },
+        { "id": "duet", "label": "Duet / Stitch", "baseCPM": 7 }
+      ]
+    },
+    {
+      "id": "newsletter",
+      "name": "Newsletter",
+      "icon": "✉",
+      "deliverables": [
+        { "id": "primary", "label": "Primary Sponsor (top)", "baseCPM": 30 },
+        { "id": "secondary", "label": "Secondary Sponsor", "baseCPM": 18 },
+        { "id": "classified", "label": "Classified / Blurb", "baseCPM": 10 }
+      ]
+    },
+    {
+      "id": "podcast",
+      "name": "Podcast",
+      "icon": "🎙",
+      "deliverables": [
+        { "id": "pre-roll", "label": "Pre-Roll (15-30s)", "baseCPM": 18 },
+        { "id": "mid-roll", "label": "Mid-Roll (60s)", "baseCPM": 25 },
+        { "id": "post-roll", "label": "Post-Roll (15s)", "baseCPM": 12 }
+      ]
+    }
+  ],
+  "nicheMultipliers": [
+    { "id": "finance", "label": "Finance & Investing", "multiplier": 2.8, "description": "Highest advertiser demand — financial products pay a premium" },
+    { "id": "b2b-saas", "label": "B2B / SaaS / Tech", "multiplier": 2.4, "description": "Software and enterprise audiences are valuable to sponsors" },
+    { "id": "health-wellness", "label": "Health & Wellness", "multiplier": 1.8, "description": "Supplements, fitness, mental health products compete heavily" },
+    { "id": "business", "label": "Business & Entrepreneurship", "multiplier": 1.9, "description": "High purchase-intent audiences for tools and courses" },
+    { "id": "real-estate", "label": "Real Estate", "multiplier": 2.0, "description": "High ticket products, strong advertiser budgets" },
+    { "id": "education", "label": "Education & Learning", "multiplier": 1.5, "description": "Online courses and edtech products match well" },
+    { "id": "lifestyle", "label": "Lifestyle & Vlogs", "multiplier": 1.0, "description": "Broad audience, baseline CPM" },
+    { "id": "food", "label": "Food & Cooking", "multiplier": 1.2, "description": "Kitchen, grocery, and meal kit sponsors" },
+    { "id": "beauty", "label": "Beauty & Fashion", "multiplier": 1.4, "description": "Strong brand budgets, competitive niche" },
+    { "id": "gaming", "label": "Gaming", "multiplier": 0.9, "description": "Young audience, lower CPM — strong volume opportunities" },
+    { "id": "travel", "label": "Travel", "multiplier": 1.3, "description": "Hotels, cards, and gear sponsors" },
+    { "id": "parenting", "label": "Parenting & Family", "multiplier": 1.6, "description": "Baby, education, and family product advertisers" },
+    { "id": "sports-fitness", "label": "Sports & Fitness", "multiplier": 1.5, "description": "Supplements, apparel, equipment brands" },
+    { "id": "pets", "label": "Pets", "multiplier": 1.3, "description": "Pet food, vet, and accessory brands" },
+    { "id": "diy-home", "label": "DIY & Home", "multiplier": 1.4, "description": "Tools, cleaning, and home improvement sponsors" }
+  ],
+  "engagementBonuses": [
+    { "minRate": 0, "maxRate": 1, "label": "Below avg (<1%)", "bonus": -0.15 },
+    { "minRate": 1, "maxRate": 2, "label": "Average (1–2%)", "bonus": 0 },
+    { "minRate": 2, "maxRate": 4, "label": "Good (2–4%)", "bonus": 0.15 },
+    { "minRate": 4, "maxRate": 7, "label": "Great (4–7%)", "bonus": 0.30 },
+    { "minRate": 7, "maxRate": 100, "label": "Exceptional (7%+)", "bonus": 0.50 }
+  ],
+  "extras": [
+    { "id": "exclusivity-30", "label": "30-day exclusivity", "feePercent": 0.20 },
+    { "id": "exclusivity-90", "label": "90-day exclusivity", "feePercent": 0.50 },
+    { "id": "usage-rights-6mo", "label": "Usage rights (6 months)", "feePercent": 0.25 },
+    { "id": "usage-rights-1yr", "label": "Usage rights (1 year)", "feePercent": 0.50 },
+    { "id": "whitelisting", "label": "Whitelisting / Paid amplification", "feePercent": 0.30 },
+    { "id": "rush", "label": "Rush delivery (<7 days)", "feePercent": 0.25 },
+    { "id": "revision-extra", "label": "Extra revision round", "feePercent": 0.10 }
+  ],
+  "sampleDeals": [
+    {
+      "id": "d1",
+      "brand": "NordVPN",
+      "platform": "youtube",
+      "deliverable": "integration",
+      "followers": 85000,
+      "engagementRate": 3.8,
+      "niche": "tech",
+      "status": "negotiating",
+      "offeredRate": 1200,
+      "suggestedRate": 1870,
+      "note": "First outreach from brand 2026-05-28",
+      "createdDate": "2026-05-28"
+    },
+    {
+      "id": "d2",
+      "brand": "Squarespace",
+      "platform": "youtube",
+      "deliverable": "mid-roll",
+      "followers": 85000,
+      "engagementRate": 3.8,
+      "niche": "lifestyle",
+      "status": "signed",
+      "offeredRate": 900,
+      "suggestedRate": 952,
+      "note": "Deal signed. Shoot by 2026-06-15.",
+      "createdDate": "2026-05-10"
+    },
+    {
+      "id": "d3",
+      "brand": "Hims & Hers",
+      "platform": "instagram",
+      "deliverable": "reel",
+      "followers": 62000,
+      "engagementRate": 5.2,
+      "niche": "health-wellness",
+      "status": "delivered",
+      "offeredRate": 1500,
+      "suggestedRate": 1300,
+      "note": "Posted 2026-05-20. Invoice sent.",
+      "createdDate": "2026-05-02"
+    },
+    {
+      "id": "d4",
+      "brand": "MorningBrew",
+      "platform": "newsletter",
+      "deliverable": "primary",
+      "followers": 14000,
+      "engagementRate": 42,
+      "niche": "business",
+      "status": "negotiating",
+      "offeredRate": 700,
+      "suggestedRate": 1064,
+      "note": "Open rate is 42% — remind them that's 3× industry avg",
+      "createdDate": "2026-06-01"
+    },
+    {
+      "id": "d5",
+      "brand": "Shopify",
+      "platform": "podcast",
+      "deliverable": "mid-roll",
+      "followers": 9500,
+      "engagementRate": 0,
+      "niche": "b2b-saas",
+      "status": "lead",
+      "offeredRate": 0,
+      "suggestedRate": 570,
+      "note": "Warm intro from a podcast network rep",
+      "createdDate": "2026-06-05"
+    },
+    {
+      "id": "d6",
+      "brand": "HelloFresh",
+      "platform": "tiktok",
+      "deliverable": "video",
+      "followers": 230000,
+      "engagementRate": 4.1,
+      "niche": "food",
+      "status": "paid",
+      "offeredRate": 2800,
+      "suggestedRate": 2760,
+      "note": "Payment received 2026-05-30.",
+      "createdDate": "2026-04-22"
+    },
+    {
+      "id": "d7",
+      "brand": "Betterment",
+      "platform": "youtube",
+      "deliverable": "integration",
+      "followers": 85000,
+      "engagementRate": 3.8,
+      "niche": "finance",
+      "status": "lead",
+      "offeredRate": 0,
+      "suggestedRate": 5236,
+      "note": "Found via their creator portal. Finance niche — premium rates apply",
+      "createdDate": "2026-06-06"
+    },
+    {
+      "id": "d8",
+      "brand": "Calm",
+      "platform": "instagram",
+      "deliverable": "story",
+      "followers": 62000,
+      "engagementRate": 5.2,
+      "niche": "health-wellness",
+      "status": "declined",
+      "offeredRate": 200,
+      "suggestedRate": 468,
+      "note": "Rate too low — passed",
+      "createdDate": "2026-05-15"
+    }
+  ],
+  "statusConfig": [
+    { "id": "lead",        "label": "Lead",        "color": "#6B7280", "bg": "#F3F4F6" },
+    { "id": "negotiating", "label": "Negotiating", "color": "#D97706", "bg": "#FEF3C7" },
+    { "id": "signed",      "label": "Signed",      "color": "#2563EB", "bg": "#DBEAFE" },
+    { "id": "delivered",   "label": "Delivered",   "color": "#7C3AED", "bg": "#EDE9FE" },
+    { "id": "paid",        "label": "Paid",        "color": "#059669", "bg": "#D1FAE5" },
+    { "id": "declined",    "label": "Declined",    "color": "#DC2626", "bg": "#FEE2E2" }
+  ]
+}

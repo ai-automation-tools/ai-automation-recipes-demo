@@ -1,0 +1,22 @@
+{
+  "schema": "ai-automation-recipes/artifact@1",
+  "recipe": "short-story",
+  "recipe_version": "0.1.0",
+  "collection": "short-stories",
+  "title": "The Tide Is Eleven Minutes Late",
+  "slug": "the-tide-is-eleven-minutes-late",
+  "date": "2026-11-15",
+  "summary": "When the tide in a small harbor town starts arriving late, the clock-keeper opens the old tide clock and finds her late husband's ledger of forty years of quiet nudges.",
+  "files": {
+    "main": "story.md"
+  },
+  "fields": {
+    "genre": "Magical Realism",
+    "tone": "Warm, wry, quietly suspenseful",
+    "word_count": "2461",
+    "status": "complete"
+  },
+  "generator": {
+    "note": "Sample from an earlier run of this recipe"
+  }
+}
