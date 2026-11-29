@@ -1,0 +1,22 @@
+{
+  "schema": "ai-automation-recipes/artifact@1",
+  "recipe": "iam-prototype",
+  "recipe_version": "0.1.0",
+  "collection": "iam-prototypes",
+  "title": "IIQ Request Status Decoder",
+  "slug": "iiq-request-status-decoder",
+  "date": "2026-08-31",
+  "summary": "Turns IdentityIQ's raw completion and execution status pair into a plain-English answer for a help desk agent, sorting requests into Done, In Progress, False Failure and Needs Escalation.",
+  "files": {
+    "main": "index.html"
+  },
+  "fields": {
+    "workflow": "weekly-iam-idea (Claude)",
+    "type": "App",
+    "theme": "UX + Detect",
+    "platform": "SailPoint IdentityIQ"
+  },
+  "generator": {
+    "note": "Sample from an earlier run of this recipe"
+  }
+}

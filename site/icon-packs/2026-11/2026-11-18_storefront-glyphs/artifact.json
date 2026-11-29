@@ -1,0 +1,20 @@
+{
+  "schema": "ai-automation-recipes/artifact@1",
+  "recipe": "icon-packs",
+  "recipe_version": "0.1.0",
+  "collection": "icon-packs",
+  "title": "Storefront Glyphs",
+  "slug": "storefront-glyphs",
+  "date": "2026-11-18",
+  "summary": "Twelve bare-glyph ecommerce page icons (cart, checkout, orders, wishlist, returns, tracking) drawn at one stroke weight, delivered as SVG, ICO and PNG for storefront and account layouts.",
+  "files": {
+    "main": "prompt.md"
+  },
+  "fields": {
+    "category": "Web-Page-Icons",
+    "count": "12 icons"
+  },
+  "generator": {
+    "note": "Sample from an earlier run of this recipe"
+  }
+}

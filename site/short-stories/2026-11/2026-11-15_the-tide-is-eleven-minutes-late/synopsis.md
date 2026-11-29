@@ -1,0 +1,3 @@
+# Synopsis
+
+When the tide in the harbor town of Penhallow Quay starts arriving later each morning, clock-keeper Odile Marrin takes apart the beloved tide clock and finds her late husband's secret ledger. For forty years he had quietly nudged the clock forward to buy the fishing fleet a margin of safety, and the polite sea had been following along on credit. Now the debt is due, and Odile must persuade the town to empty its cellars, then ask the sea itself, politely, to settle up gently.

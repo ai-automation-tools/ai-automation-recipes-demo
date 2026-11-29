@@ -1,0 +1,17 @@
+{
+  "schema": "ai-automation-recipes/artifact@1",
+  "recipe": "future-cities",
+  "recipe_version": "0.1.0",
+  "collection": "future-cities",
+  "title": "Future Cities: Lisbon",
+  "slug": "lisbon",
+  "date": "2026-11-07",
+  "summary": "Lisbon in 2500 keeps its limestone monuments and red bridge while the Tagus shoreline becomes tidal gardens and floating neighborhoods, with ceramic arcologies, solar sails and magnetic trams on the hills.",
+  "files": {
+    "main": "city.md"
+  },
+  "fields": {},
+  "generator": {
+    "note": "Sample from an earlier run of this recipe"
+  }
+}

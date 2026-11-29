@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rate Scout — Creator Sponsorship Rate Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="logo">
+    <div class="logo-icon">🎯</div>
+    Rate Scout <span class="dim">/ Creator Rates</span>
+  </div>
+  <nav>
+    <button class="tab-btn active" data-tab="calc">Calculator</button>
+    <button class="tab-btn" data-tab="pipeline">Deal Pipeline</button>
+    <span class="badge-pro">PRO</span>
+  </nav>
+</header>
+
+<!-- ── CALCULATOR TAB ── -->
+<div class="page active" id="calc">
+
+  <div class="calc-grid">
+
+    <!-- Left: Inputs -->
+    <div>
+      <div class="card" style="margin-bottom:20px">
+        <div class="card-title">Platform</div>
+        <div id="platform-grid" class="platform-grid field"></div>
+      </div>
+
+      <div class="card" style="margin-bottom:20px">
+        <div class="card-title">Deliverable</div>
+        <div id="deliverable-grid" class="deliverable-grid field"></div>
+      </div>
+
+      <div class="card" style="margin-bottom:20px">
+        <div class="card-title">Your Audience</div>
+
+        <div class="field">
+          <label>Followers / Subscribers / Downloads (per episode)</label>
+          <input type="number" id="followers-input" value="85000" min="1" placeholder="e.g. 85000">
+        </div>
+
+        <div class="field">
+          <label id="engagement-label">Engagement Rate (%)</label>
+          <input type="number" id="engagement-input" value="3.5" min="0" max="100" step="0.1" placeholder="e.g. 3.5">
+        </div>
+
+        <div class="field">
+          <label>Content Niche</label>
+          <div class="select-wrapper">
+            <select id="niche-select"></select>
+          </div>
+          <div class="niche-meta" id="niche-meta"></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-title">Add-Ons & Extras</div>
+        <div id="extras-list" class="extras-list"></div>
+      </div>
+    </div>
+
+    <!-- Right: Output -->
+    <div>
+      <div class="rate-output" style="margin-bottom:20px">
+        <div class="rate-label">Recommended Rate Range</div>
+        <div class="rate-range">
+          <span id="rate-low">$—</span>
+          <span class="sep">—</span>
+          <span id="rate-high">$—</span>
+        </div>
+        <div class="rate-midpoint">Mid-point: <strong id="rate-mid">$—</strong></div>
+      </div>
+
+      <div class="breakdown">
+        <div class="breakdown-title">How we got there</div>
+        <div id="breakdown-rows"></div>
+      </div>
+
+      <div style="margin-top:16px; padding:16px; background:var(--surface); border:1px solid var(--border); border-radius:var(--radius)">
+        <p style="font-size:13px; color:var(--text-dim); line-height:1.6">
+          <strong style="color:var(--text)">About this estimate</strong><br>
+          Rates are calculated from 2026 platform CPM benchmarks, niche advertiser demand multipliers, and your engagement tier.
+          The range accounts for negotiation room — quote the mid-point, start at the high end.
+          Add usage rights and exclusivity <em>before</em> you reply to any brand brief.
+        </p>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- ── PIPELINE TAB ── -->
+<div class="page" id="pipeline">
+  <div class="pipeline-header">
+    <div class="pipeline-title">Deal Pipeline</div>
+    <div class="revenue-summary">
+      <div class="rev-item">
+        <div class="rev-val" id="rev-total">—</div>
+        <div class="rev-label">Expected revenue</div>
+      </div>
+      <div class="rev-divider"></div>
+      <div class="rev-item">
+        <div class="rev-val" id="rev-count">—</div>
+        <div class="rev-label">Active deals</div>
+      </div>
+      <div class="rev-divider"></div>
+      <div class="rev-item">
+        <div class="rev-val" id="rev-paid">—</div>
+        <div class="rev-label">Collected</div>
+      </div>
+    </div>
+  </div>
+
+  <div id="pipeline-board" class="pipeline-board"></div>
+
+  <p class="scroll-hint">← Scroll horizontally to see all columns on small screens · Click any deal card for details</p>
+</div>
+
+<!-- ── Deal Modal ── -->
+<div class="modal-overlay" id="modal-overlay">
+  <div class="modal">
+    <div class="modal-header">
+      <div class="modal-brand" id="modal-brand">Brand Name</div>
+      <button class="modal-close" id="modal-close">✕</button>
+    </div>
+
+    <div class="modal-field">
+      <div class="mf-label">Status</div>
+      <div class="mf-value" id="modal-status"></div>
+    </div>
+    <div class="modal-field">
+      <div class="mf-label">Platform & Deliverable</div>
+      <div class="mf-value" id="modal-platform"></div>
+    </div>
+    <div class="modal-field">
+      <div class="mf-label">Suggested Rate</div>
+      <div class="mf-value" id="modal-suggested" style="color:var(--accent-bright);font-weight:700"></div>
+    </div>
+    <div class="modal-field">
+      <div class="mf-label">Brand's Offered Rate</div>
+      <div class="mf-value" id="modal-offered"></div>
+    </div>
+    <div class="modal-field">
+      <div class="mf-label">Notes</div>
+      <div class="modal-note" id="modal-note"></div>
+    </div>
+    <div class="modal-field">
+      <div class="mf-label">Created</div>
+      <div class="mf-value" id="modal-date" style="color:var(--text-dim)"></div>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

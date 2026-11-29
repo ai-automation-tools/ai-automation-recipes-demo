@@ -1,0 +1,20 @@
+{
+  "schema": "ai-automation-recipes/artifact@1",
+  "recipe": "voiceover-script-generator",
+  "recipe_version": "0.1.0",
+  "collection": "voiceover-scripts",
+  "title": "The Army Lost a War to Emus",
+  "slug": "emu-war-machine-guns-australia",
+  "date": "2026-11-22",
+  "summary": "A 92-second script on the 1932 Great Emu War, when Australian soldiers with Lewis guns were sent against crop-raiding emus in Western Australia and withdrew without solving the problem.",
+  "files": {
+    "main": "script.md"
+  },
+  "fields": {
+    "category": "historical-oddities",
+    "topicSlug": "emu-war-machine-guns-australia"
+  },
+  "generator": {
+    "note": "Sample from an earlier run of this recipe"
+  }
+}

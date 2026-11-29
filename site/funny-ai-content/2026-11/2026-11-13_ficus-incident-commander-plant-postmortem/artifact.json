@@ -1,0 +1,20 @@
+{
+  "schema": "ai-automation-recipes/artifact@1",
+  "recipe": "funny-ai-content",
+  "recipe_version": "0.1.0",
+  "collection": "funny-ai-content",
+  "title": "My Ficus Has an Incident Commander Now",
+  "slug": "ficus-incident-commander-plant-postmortem",
+  "date": "2026-11-13",
+  "summary": "An AI agent runs full SRE-style incident response for one dying houseplant, with severity levels, a status page and a blameless postmortem that blames you.",
+  "files": {
+    "main": "ficus-incident-commander-plant-postmortem_2026-11-13.md"
+  },
+  "fields": {
+    "type": "funny-ai-content",
+    "format": "mock product demo / short vertical video"
+  },
+  "generator": {
+    "note": "Sample from an earlier run of this recipe"
+  }
+}
