@@ -1,0 +1,20 @@
+{
+  "schema": "ai-automation-recipes/artifact@1",
+  "recipe": "poster",
+  "recipe_version": "0.1.0",
+  "collection": "posters",
+  "title": "Aetheria: The Luminescent Quantum Sanctum",
+  "slug": "aetheria-luminescent-quantum-sanctum",
+  "date": "2026-12-10",
+  "summary": "A virtual-reality sanctuary of floating glass monoliths over a neon-lit lake, each holding a glowing garden of circuit-veined trees, with butterflies drifting through the light.",
+  "files": {
+    "main": "caption.md"
+  },
+  "fields": {
+    "theme": "Virtual Reality World",
+    "style": "Futuristic Solarpunk / Quantum Synth"
+  },
+  "generator": {
+    "note": "Sample from an earlier run of this recipe"
+  }
+}

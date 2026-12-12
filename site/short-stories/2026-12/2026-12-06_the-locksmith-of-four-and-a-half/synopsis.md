@@ -1,0 +1,3 @@
+# Synopsis
+
+Dolores Okafor-Ruiz is a locksmith whose picks open only the doors of people who truly live behind them. It is a gift that has quietly exposed her own half-lived life: her apartment door has stuck for nine years. When elderly Anselm Pryce asks her to open Four and a Half, a long-vanished unit he and his late wife once shared, she can't do it for him, and has to find another way in. The door opens, and Dolores finally unpacks her own boxes.

@@ -1,0 +1,15 @@
+{
+  "schema": "ai-automation-recipes/artifact@1",
+  "recipe": "ai-meme-generator",
+  "recipe_version": "0.1.0",
+  "collection": "ai-memes",
+  "title": "The Dumbest Phone",
+  "slug": "ai-meme-4",
+  "date": "2026-07-06",
+  "summary": "Two panels: a stressed student buried in notifications and glowing phones, and a calm one at a tidy desk with a basic keypad phone. Sometimes the smartest choice is the dumbest phone.",
+  "files": {},
+  "fields": {},
+  "generator": {
+    "note": "Sample from an earlier run of this recipe"
+  }
+}

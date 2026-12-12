@@ -1,0 +1,17 @@
+{
+  "schema": "ai-automation-recipes/artifact@1",
+  "recipe": "future-cities",
+  "recipe_version": "0.1.0",
+  "collection": "future-cities",
+  "title": "Future Cities: Oslo",
+  "slug": "oslo",
+  "date": "2026-11-21",
+  "summary": "Oslo in 2500 seen from Ekeberg: the Opera House, City Hall and Akershus Fortress still anchor the waterfront while elevated districts carry spruce forests above tidal wetlands, with a maglev behind the old buildings.",
+  "files": {
+    "main": "city.md"
+  },
+  "fields": {},
+  "generator": {
+    "note": "Sample from an earlier run of this recipe"
+  }
+}

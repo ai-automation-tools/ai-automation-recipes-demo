@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Evidence Stamp demo</title>
+  <link rel="stylesheet" href="extension/popup.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <p class="intro">Open the toolbar button (it starts open). Two controls on this fictional admin console have drifted since the last capture. Press <strong>Stamp page &amp; save record</strong> to see the stamp land on the page.</p>
+  <div class="window">
+    <div class="titlebar">
+      <div class="dots"><i></i><i></i><i></i></div>
+      <div class="urlbar" id="url">https://admin.example-idp.com/settings/security</div>
+      <button class="toolbtn" id="toolbtn" aria-expanded="true" aria-controls="popup-panel" title="Evidence Stamp">ES<span class="badge" id="badge" hidden></span></button>
+    </div>
+    <div class="popup-panel" id="popup-panel">
+      <!-- Same markup as extension/popup.html (scripts are loaded below) -->
+      <main class="evs">
+        <header class="evs-head">
+          <h1>Evidence Stamp</h1>
+          <span id="evs-url" class="evs-url">reading page…</span>
+        </header>
+        <section id="evs-summary" class="evs-summary" aria-live="polite"></section>
+        <ul id="evs-list" class="evs-list"></ul>
+        <div class="evs-actions">
+          <button id="evs-stamp" type="button">Stamp page &amp; save record</button>
+          <button id="evs-download" type="button" disabled>Download record</button>
+        </div>
+        <p id="evs-note" class="evs-note"></p>
+        <p class="evs-foot">Nothing leaves this browser. Records live in local storage.</p>
+      </main>
+    </div>
+    <div class="page" id="mock-page"></div>
+  </div>
+  <script id="inline-data" type="application/json">{"url": "https://admin.example-idp.com/settings/security?tab=policies", "state": {"captures": {"mfa-admins": {"value": "Enforced for all admins", "at": "2026-11-02T15:04:11.000Z"}, "session-length": {"value": "8 hours", "at": "2026-11-02T15:04:11.000Z"}, "scim-deprovision": {"value": "Enabled", "at": "2026-11-02T15:04:11.000Z"}, "log-retention": {"value": "400 days", "at": "2026-11-02T15:04:11.000Z"}}, "records": []}, "site": {"org": "Northwind Labs (fictional)", "console": "Example IdP Admin", "signedInAs": "dana.ops@example.com", "sections": [{"title": "Authentication", "rows": [["Require MFA for admin roles", "Optional for 3 groups"], ["Allowed MFA factors", "Passkey, authenticator app"], ["Maximum session length", "30 days"]]}, {"title": "Lifecycle", "rows": [["Deprovision on HR termination", "Enabled"], ["Inactive account lock", "After 90 days"]]}, {"title": "Logging", "rows": [["Audit log retention", "400 days"], ["Log export destination", "logs.example.com (SIEM)"]]}]}}</script>
+  <script src="extension/rules.js"></script>
+  <script src="extension/content.js"></script>
+  <script src="extension/popup.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

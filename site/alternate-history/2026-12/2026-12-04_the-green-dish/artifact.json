@@ -1,0 +1,21 @@
+{
+  "schema": "ai-automation-recipes/artifact@1",
+  "recipe": "alternate-history",
+  "recipe_version": "0.1.0",
+  "collection": "alternate-history",
+  "title": "The Green Dish",
+  "slug": "the-green-dish",
+  "date": "2026-12-04",
+  "summary": "What if a working antibiotic was found and put into hospital use in Edinburgh in the 1820s, a century before penicillin? Surgery and war change first, and overuse brings resistance long before germ theory explains it.",
+  "files": {
+    "main": "story.md"
+  },
+  "fields": {
+    "era": "19th Century Medicine",
+    "word_count": "971",
+    "scenes_rendered": "8/8"
+  },
+  "generator": {
+    "note": "Sample from an earlier run of this recipe"
+  }
+}

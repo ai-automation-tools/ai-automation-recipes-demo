@@ -1,0 +1,32 @@
+{
+  "url": "https://admin.example-idp.com/settings/security?tab=policies",
+  "state": {
+    "captures": {
+      "mfa-admins": { "value": "Enforced for all admins", "at": "2026-11-02T15:04:11.000Z" },
+      "session-length": { "value": "8 hours", "at": "2026-11-02T15:04:11.000Z" },
+      "scim-deprovision": { "value": "Enabled", "at": "2026-11-02T15:04:11.000Z" },
+      "log-retention": { "value": "400 days", "at": "2026-11-02T15:04:11.000Z" }
+    },
+    "records": []
+  },
+  "site": {
+    "org": "Northwind Labs (fictional)",
+    "console": "Example IdP Admin",
+    "signedInAs": "dana.ops@example.com",
+    "sections": [
+      { "title": "Authentication", "rows": [
+        ["Require MFA for admin roles", "Optional for 3 groups"],
+        ["Allowed MFA factors", "Passkey, authenticator app"],
+        ["Maximum session length", "30 days"]
+      ]},
+      { "title": "Lifecycle", "rows": [
+        ["Deprovision on HR termination", "Enabled"],
+        ["Inactive account lock", "After 90 days"]
+      ]},
+      { "title": "Logging", "rows": [
+        ["Audit log retention", "400 days"],
+        ["Log export destination", "logs.example.com (SIEM)"]
+      ]}
+    ]
+  }
+}

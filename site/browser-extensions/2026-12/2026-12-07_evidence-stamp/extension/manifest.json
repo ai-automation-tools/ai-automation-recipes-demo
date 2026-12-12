@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "Evidence Stamp",
+  "version": "0.1.0",
+  "description": "Reads the control settings on an admin console page, flags what drifted since your last capture, and stamps the page so a screenshot carries its own date and URL.",
+  "action": {
+    "default_title": "Evidence Stamp",
+    "default_popup": "popup.html"
+  },
+  "permissions": ["activeTab", "scripting", "storage"]
+}
