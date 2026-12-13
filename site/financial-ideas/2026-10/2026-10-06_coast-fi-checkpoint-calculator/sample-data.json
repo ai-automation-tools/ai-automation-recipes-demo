@@ -1,0 +1,15 @@
+{
+  "note": "Synthetic profiles for the Coast FI Checkpoint demo. Dollar amounts are in today's dollars; returns are real (after-inflation) annual rates. No real people.",
+  "profiles": [
+    { "id": "p01", "label": "Early-career saver, 26",               "age": 26, "retireAge": 60, "balance": 42000,  "monthlyContribution": 900,  "annualSpend": 55000,  "guaranteedIncome": 0,     "withdrawalRate": 4.0, "realReturn": 5.0 },
+    { "id": "p02", "label": "Mid-30s couple, two 401(k)s",           "age": 35, "retireAge": 62, "balance": 310000, "monthlyContribution": 2400, "annualSpend": 80000,  "guaranteedIncome": 24000, "withdrawalRate": 3.9, "realReturn": 5.0 },
+    { "id": "p03", "label": "Already coasting, 38",                  "age": 38, "retireAge": 65, "balance": 420000, "monthlyContribution": 1500, "annualSpend": 60000,  "guaranteedIncome": 18000, "withdrawalRate": 4.0, "realReturn": 5.0 },
+    { "id": "p04", "label": "Career switcher, 41",                   "age": 41, "retireAge": 67, "balance": 95000,  "monthlyContribution": 1100, "annualSpend": 52000,  "guaranteedIncome": 22000, "withdrawalRate": 4.0, "realReturn": 4.5 },
+    { "id": "p05", "label": "High spender, late start, 45",          "age": 45, "retireAge": 65, "balance": 180000, "monthlyContribution": 2000, "annualSpend": 110000, "guaranteedIncome": 30000, "withdrawalRate": 3.9, "realReturn": 5.0 },
+    { "id": "p06", "label": "Lean FIRE planner, 30",                 "age": 30, "retireAge": 50, "balance": 150000, "monthlyContribution": 2500, "annualSpend": 40000,  "guaranteedIncome": 0,     "withdrawalRate": 3.5, "realReturn": 5.0 },
+    { "id": "p07", "label": "Optimist at 7% real (compare to p08)",  "age": 33, "retireAge": 60, "balance": 200000, "monthlyContribution": 1200, "annualSpend": 70000,  "guaranteedIncome": 0,     "withdrawalRate": 4.0, "realReturn": 7.0 },
+    { "id": "p08", "label": "Same person at 4% real",                "age": 33, "retireAge": 60, "balance": 200000, "monthlyContribution": 1200, "annualSpend": 70000,  "guaranteedIncome": 0,     "withdrawalRate": 4.0, "realReturn": 4.0 },
+    { "id": "p09", "label": "Part-time at 50, pension coming",       "age": 50, "retireAge": 63, "balance": 520000, "monthlyContribution": 800,  "annualSpend": 72000,  "guaranteedIncome": 36000, "withdrawalRate": 4.0, "realReturn": 4.0 },
+    { "id": "p10", "label": "New grad, nothing saved yet, 23",       "age": 23, "retireAge": 62, "balance": 3000,   "monthlyContribution": 500,  "annualSpend": 50000,  "guaranteedIncome": 0,     "withdrawalRate": 4.0, "realReturn": 5.0 }
+  ]
+}

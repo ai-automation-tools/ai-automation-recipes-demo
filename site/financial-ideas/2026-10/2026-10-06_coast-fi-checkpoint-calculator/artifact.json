@@ -1,0 +1,22 @@
+{
+  "schema": "ai-automation-recipes/artifact@1",
+  "recipe": "finance-app-prototype",
+  "recipe_version": "0.1.0",
+  "collection": "financial-ideas",
+  "title": "Coast FI Checkpoint Calculator",
+  "slug": "coast-fi-checkpoint-calculator",
+  "date": "2026-10-06",
+  "summary": "Shows whether your current balance could grow to your financial-independence number if you stopped saving today, with a month-by-month projection and a grid of return and withdrawal-rate assumptions.",
+  "files": {
+    "main": "index.html"
+  },
+  "fields": {
+    "workflow": "weekly-financial-idea (Claude)",
+    "type": "App",
+    "theme": "Net-Worth + Investing",
+    "finance_area": "Net-Worth"
+  },
+  "generator": {
+    "note": "Sample from an earlier run of this recipe"
+  }
+}

@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Evidence Stamp</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <main class="evs">
+    <header class="evs-head">
+      <h1>Evidence Stamp</h1>
+      <span id="evs-url" class="evs-url">reading page…</span>
+    </header>
+    <section id="evs-summary" class="evs-summary" aria-live="polite"></section>
+    <ul id="evs-list" class="evs-list"></ul>
+    <div class="evs-actions">
+      <button id="evs-stamp" type="button">Stamp page &amp; save record</button>
+      <button id="evs-download" type="button" disabled>Download record</button>
+    </div>
+    <p id="evs-note" class="evs-note"></p>
+    <p class="evs-foot">Nothing leaves this browser. Records live in local storage.</p>
+  </main>
+  <script src="rules.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

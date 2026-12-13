@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Coast FI Checkpoint</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1>Coast FI Checkpoint</h1>
+    <p class="tagline">Have you already saved enough that growth alone gets you to retirement? And if not, at what age do you get there?</p>
+  </header>
+
+  <main class="layout">
+    <section class="panel inputs" aria-labelledby="inputs-title">
+      <h2 id="inputs-title">Your numbers</h2>
+
+      <label for="profile-select">Load a sample profile</label>
+      <select id="profile-select"></select>
+
+      <fieldset>
+        <legend>Timeline</legend>
+        <div class="row">
+          <label>Current age <input type="number" id="age" min="16" max="80" step="1"></label>
+          <label>Retirement age <input type="number" id="retireAge" min="30" max="85" step="1"></label>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Portfolio today</legend>
+        <label>Invested for retirement ($) <input type="number" id="balance" min="0" step="1000"></label>
+        <label>Monthly contribution now ($) <input type="number" id="monthlyContribution" min="0" step="50"></label>
+      </fieldset>
+
+      <fieldset>
+        <legend>Retirement spending (today's dollars)</legend>
+        <label>Annual spending ($) <input type="number" id="annualSpend" min="0" step="1000"></label>
+        <label>Guaranteed income, per year ($)
+          <input type="number" id="guaranteedIncome" min="0" step="1000">
+          <small>Social Security estimate, pension, annuity. Leave at 0 to be conservative.</small>
+        </label>
+      </fieldset>
+
+      <fieldset>
+        <legend>Assumptions</legend>
+        <label>Withdrawal rate (%) <input type="number" id="withdrawalRate" min="2" max="8" step="0.1"></label>
+        <div class="chips" role="group" aria-label="Withdrawal rate presets">
+          <button type="button" class="chip" data-wr="3.5">3.5% cautious</button>
+          <button type="button" class="chip" data-wr="3.9">3.9% Morningstar 2026</button>
+          <button type="button" class="chip" data-wr="4.0">4.0% classic rule</button>
+        </div>
+        <label>Expected real return (%)
+          <input type="number" id="realReturn" min="0" max="10" step="0.5">
+          <small>After inflation. This is your guess, not a forecast. Check the grid below to see how much it matters.</small>
+        </label>
+      </fieldset>
+    </section>
+
+    <section class="results" aria-live="polite">
+      <div id="verdict" class="verdict"></div>
+
+      <div class="tiles">
+        <div class="tile"><span class="tile-label">FI number at retirement</span><span class="tile-value" id="t-fi">–</span><span class="tile-note" id="t-fi-note"></span></div>
+        <div class="tile"><span class="tile-label">Coast number today</span><span class="tile-value" id="t-coast">–</span><span class="tile-note" id="t-coast-note"></span></div>
+        <div class="tile"><span class="tile-label">Coast age at current pace</span><span class="tile-value" id="t-coast-age">–</span><span class="tile-note" id="t-coast-age-note"></span></div>
+        <div class="tile"><span class="tile-label">Full FI age at current pace</span><span class="tile-value" id="t-fi-age">–</span><span class="tile-note" id="t-fi-age-note"></span></div>
+      </div>
+
+      <div class="panel chart-panel">
+        <h2>Balance vs. the coast line, by age</h2>
+        <ul class="legend" aria-label="Chart legend">
+          <li><span class="swatch s-contrib"></span>Balance if you keep contributing</li>
+          <li><span class="swatch s-stop"></span>Balance if you stop today</li>
+          <li><span class="swatch s-line dashed"></span>Coast line (what you need at each age)</li>
+        </ul>
+        <div class="chart-wrap">
+          <svg id="chart" role="img" aria-label="Projected balance versus coast threshold by age"></svg>
+          <div id="tooltip" class="tooltip" hidden></div>
+        </div>
+        <details>
+          <summary>Show the numbers as a table</summary>
+          <div class="table-scroll"><table id="year-table"></table></div>
+        </details>
+      </div>
+
+      <div class="panel">
+        <h2>How fragile is your coast number?</h2>
+        <p class="hint">Coast number today across return and withdrawal-rate assumptions. Cells marked ✓ are ones your current balance already covers.</p>
+        <div class="table-scroll"><table id="grid" class="grid"></table></div>
+      </div>
+
+      <div class="panel math">
+        <h2>The math</h2>
+        <ol>
+          <li><b>FI number</b> = (annual spending − guaranteed income) ÷ withdrawal rate.</li>
+          <li><b>Coast number today</b> = FI number ÷ (1 + real return)<sup>years to retirement</sup>.</li>
+          <li><b>Coast age</b> = the first month your projected balance (with contributions) meets the coast line for that month. After that, you could stop contributing and still arrive at the FI number, if returns hold.</li>
+        </ol>
+        <p class="hint">Everything is in today's dollars, so the return is a real (after-inflation) rate. Nothing you type leaves this page.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    An estimator for education and planning, not personalized investment or tax advice. Returns aren't guaranteed.
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

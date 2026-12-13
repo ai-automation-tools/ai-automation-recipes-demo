@@ -1,0 +1,8 @@
+# Image Generation Prompt
+
+- **Model**: codex gpt-image-2 (free, ChatGPT subscription)
+- **Positive Prompt**:
+  > A high-resolution, professional vertical poster design (2:3 aspect ratio) titled 'Aetheria: The Luminescent Quantum Sanctum' in a futuristic Solarpunk and Quantum Synth visual style. The composition is perfectly centered and balanced, depicting a boundless virtual reality sanctuary. Suspended in mid-air above a mirror-like ocean of fluid, glowing liquid neon are massive floating geometric monoliths made of frosted glass and intricate golden quantum circuitry. Inside these translucent monoliths, thriving digital ecosystems flourish with glowing bioluminescent flora, iridescent holographic butterflies, and branching light-tendrils. Overhead, radiant sunlight fractals split into shifting kaleidoscope patterns, casting hyper-detailed volumetric rays and chromatic light across the scene. Color palette features deep electric teal, vivid magenta, liquid cyan, violet, and shimmering solar gold. Textures include polished chrome, glass refractivity, smooth water reflections, and glowing micro-circuits. Integrated artistically at the bottom center in an elegant, glowing, sleek sans-serif font is the text: 'Surrender to the Infinite Horizon of Thought and Light.' The typography subtlely bleeds into the neon water reflections with a radiant synth aura. Rendered in 8k resolution, octane render, ultra-detailed, photorealistic lighting, cinematic visual artwork.
+- **Negative Prompt**: 
+  > blurry, low resolution, bad typography, misspelled text, unreadable text, cluttered composition, asymmetrical, dull colors, dark muddy tones, noise, artifacts, low quality render, distorted geometry, flat lighting, cropped text
+- **Aspect Ratio**: 2:3

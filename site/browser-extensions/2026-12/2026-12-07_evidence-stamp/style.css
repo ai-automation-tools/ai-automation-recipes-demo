@@ -1,0 +1,19 @@
+* { box-sizing: border-box; }
+body { margin: 0; padding: 16px; background: #e9eef0; font: 14px/1.5 system-ui, -apple-system, Segoe UI, sans-serif; color: #1c2b2d; }
+.intro { max-width: 760px; margin: 0 auto 12px; }
+.window { position: relative; max-width: 760px; margin: 0 auto; background: #fff; border-radius: 10px; box-shadow: 0 8px 30px rgba(0,0,0,.18); overflow: hidden; }
+.titlebar { display: flex; align-items: center; gap: 10px; padding: 8px 10px; background: #d9e0e3; }
+.dots { display: flex; gap: 5px; } .dots i { width: 10px; height: 10px; border-radius: 50%; background: #aab6ba; }
+.urlbar { flex: 1; padding: 4px 10px; background: #fff; border-radius: 14px; font-size: 12px; color: #4a5c60; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+.toolbtn { position: relative; width: 30px; height: 30px; border: 0; border-radius: 6px; background: #0f2a2a; color: #2fd6a1; font-weight: 700; font-size: 11px; cursor: pointer; }
+.badge { position: absolute; top: -5px; right: -5px; min-width: 16px; padding: 0 4px; border-radius: 8px; background: #e5484d; color: #fff; font-size: 10px; line-height: 16px; }
+.popup-panel { position: absolute; top: 46px; right: 10px; z-index: 5; border-radius: 8px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,.35); }
+.popup-panel[hidden] { display: none; }
+.page { position: relative; min-height: 520px; padding: 16px 20px 70px; }
+.mp-head { display: flex; justify-content: space-between; padding-bottom: 8px; border-bottom: 1px solid #dde4e6; font-size: 13px; }
+.mp-head span { color: #6a7b7f; }
+.page h2 { font-size: 18px; margin: 14px 0 4px; }
+.mp-sec h3 { font-size: 12px; text-transform: uppercase; letter-spacing: .06em; color: #6a7b7f; margin: 16px 0 4px; }
+.mp-row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; padding: 7px 0; border-bottom: 1px solid #eef2f3; max-width: 420px; }
+.mp-row span:last-child { font-weight: 600; }
+@media (max-width: 800px) { .popup-panel { position: static; margin: 0 auto; border-radius: 0; } .popup-panel .evs { width: 100%; } }

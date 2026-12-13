@@ -1,0 +1,21 @@
+{
+  "schema": "ai-automation-recipes/artifact@1",
+  "recipe": "short-story",
+  "recipe_version": "0.1.0",
+  "collection": "short-stories",
+  "title": "The Locksmith of Four and a Half",
+  "slug": "the-locksmith-of-four-and-a-half",
+  "date": "2026-12-06",
+  "summary": "A locksmith whose picks only open doors for people who truly live behind them is asked by an elderly neighbour to open a long-vanished apartment, and finds she has to deal with her own stuck door first.",
+  "files": {
+    "main": "story.md"
+  },
+  "fields": {
+    "genre": "Magical Realism",
+    "tone": "Wry, tender, quietly melancholy",
+    "word_count": "2351"
+  },
+  "generator": {
+    "note": "Sample from an earlier run of this recipe"
+  }
+}
