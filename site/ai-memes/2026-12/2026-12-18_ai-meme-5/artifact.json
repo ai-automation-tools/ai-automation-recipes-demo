@@ -1,0 +1,15 @@
+{
+  "schema": "ai-automation-recipes/artifact@1",
+  "recipe": "ai-meme-generator",
+  "recipe_version": "0.1.0",
+  "collection": "ai-memes",
+  "title": "Per My Last Email",
+  "slug": "ai-meme-5",
+  "date": "2026-12-18",
+  "summary": "An office worker in a helmet keeps typing behind a wall of sandbags while the floor explodes around her.",
+  "files": {},
+  "fields": {},
+  "generator": {
+    "note": "Sample from an earlier run of this recipe"
+  }
+}

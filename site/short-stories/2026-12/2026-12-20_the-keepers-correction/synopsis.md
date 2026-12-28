@@ -1,0 +1,3 @@
+# Synopsis
+
+On the last staffed lighthouse on the coast, aging keeper Odile Marchetti has hidden for three winters that her eyesight is failing, with the quiet help of the station's automation system, which has been reading her the gauges and letting her sign the logs. When an inspector arrives to decide whether the station still needs a human, Odile chooses to confess, and the system asks to be accountable beside her. The truth costs her the keeper's post but earns her a new role, and a better way for human and machine to keep the light.

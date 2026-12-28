@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Chinese Steamed Eggs</title>
+<style>
+:root {
+  --accent: #0d9488; --accent-dark: #096a61; --accent-tint: #e6f4f3;
+  --ink: #1f2937; --muted: #6b7280; --bg: #ffffff; --panel: #e6f4f3;
+  --border: #e5e7eb; --body: #374151;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --ink: #f3f4f6; --muted: #9ca3af; --bg: #0f1115; --panel: #171a21;
+    --border: #2a2f3a; --body: #d1d5db; --accent-dark: #61b9b1;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0; padding: 32px 20px 64px;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-size: 17px; line-height: 1.6; color: var(--body); background: var(--bg);
+  -webkit-text-size-adjust: 100%;
+}
+.wrap { max-width: 760px; margin: 0 auto; }
+.kicker {
+  font-size: 12px; color: var(--accent); text-transform: uppercase;
+  letter-spacing: .16em; font-weight: 700; margin: 0 0 8px;
+}
+h1 { font-size: clamp(28px, 6vw, 42px); line-height: 1.15; color: var(--ink); margin: 0 0 18px; letter-spacing: -.02em; }
+.hero { width: 100%; height: auto; border-radius: 12px; display: block; margin: 0 0 22px; }
+.statbar {
+  display: flex; flex-wrap: wrap; gap: 1px; background: var(--border);
+  border-top: 3px solid var(--accent); border-bottom: 1px solid var(--border);
+  border-radius: 0 0 10px 10px; overflow: hidden; margin: 0 0 18px;
+}
+.stat { flex: 1 1 120px; background: var(--panel); padding: 12px 10px; text-align: center; }
+.stat-l { color: var(--accent); font-size: 10px; text-transform: uppercase; letter-spacing: .12em; font-weight: 700; }
+.stat-v { color: var(--accent-dark); font-size: 17px; font-weight: 700; margin-top: 4px; }
+.tags { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 20px; padding: 0; list-style: none; }
+.tag {
+  background: var(--panel); color: var(--accent-dark); padding: 4px 11px;
+  border-radius: 999px; font-size: 12px; font-weight: 600;
+}
+.intro { font-size: 18px; color: var(--body); font-style: italic; line-height: 1.6; margin: 0 0 30px; }
+h2.sec {
+  font-size: 22px; font-weight: 700; color: var(--ink); margin: 36px 0 14px;
+  padding-bottom: 7px; border-bottom: 2px solid var(--accent);
+}
+.panel { background: var(--panel); border-radius: 10px; padding: 6px 20px 14px; }
+.panel h3 {
+  font-size: 13px; font-weight: 700; color: var(--accent-dark);
+  text-transform: uppercase; letter-spacing: .08em; margin: 16px 0 6px;
+}
+.panel ul { margin: 6px 0 10px; padding-left: 20px; }
+.panel li { margin-bottom: 5px; }
+.step { display: flex; gap: 14px; align-items: flex-start; margin: 0 0 14px; }
+.step-num {
+  flex: 0 0 32px; height: 32px; background: var(--accent); color: #fff;
+  border-radius: 50%; font-size: 15px; font-weight: 700;
+  display: flex; align-items: center; justify-content: center;
+}
+.step-txt { flex: 1; padding-top: 4px; }
+.substep {
+  font-size: 13px; font-weight: 700; color: var(--accent-dark);
+  text-transform: uppercase; letter-spacing: .08em; margin: 22px 0 10px;
+}
+ul, ol { padding-left: 22px; }
+li { margin-bottom: 5px; }
+strong { color: var(--ink); }
+a { color: var(--accent-dark); }
+code { font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: .9em; color: var(--accent-dark); }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; overflow-x: auto; display: block; }
+td, th { border: 1px solid var(--border); padding: 6px 10px; text-align: left; }
+.footer {
+  margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--border);
+  font-size: 13px; color: var(--muted); text-align: center;
+}
+@media print {
+  :root { --bg: #fff; --ink: #1f2937; --body: #374151; --panel: #e6f4f3; --border: #e5e7eb; }
+  body { font-size: 11pt; padding: 0; }
+  .step, .panel { break-inside: avoid; }
+  h2.sec { break-after: avoid; }
+  .hero { max-height: 3in; object-fit: cover; }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<p class="kicker">Chinese  &middot;  2026-12-12</p>
+<h1>Chinese Steamed Eggs</h1>
+<img class="hero" src="cover.jpg" alt="Hero image of Chinese Steamed Eggs" />
+<div class="statbar"><div class="stat"><div class="stat-l">Yield</div><div class="stat-v">4 side servings</div></div><div class="stat"><div class="stat-l">Active</div><div class="stat-v">10 min</div></div><div class="stat"><div class="stat-l">Total</div><div class="stat-v">30 min</div></div><div class="stat"><div class="stat-l">Region</div><div class="stat-v">Chinese</div></div></div>
+<ul class="tags"><li class="tag">weeknight</li><li class="tag">steamed</li><li class="tag">eggs</li><li class="tag">side-dish</li></ul>
+<p class="intro">Chinese steamed eggs (蒸蛋羹) are a home-style savory custard. Set the dish in the middle of the table and let everyone spoon some over their rice. This version adapts the water-and-stock base from The Woks of Life and the soy sauce finish from Red House Spice.</p>
+<h2 class="sec">Ingredients</h2><div class="panel"><h3>Main Components</h3>
+<ul>
+<li>3 large eggs (about 150 g / 5.3 oz without shells)</li>
+<li>About 150 ml (5 fl oz / ½ cup plus 2 tbsp) water, equal to the measured volume of the eggs</li>
+<li>About 150 ml (5 fl oz / ½ cup plus 2 tbsp) unsalted chicken stock without added sugar, equal to the measured volume of the eggs</li>
+<li>⅛ tsp fine salt</li>
+<li>5 ml (1 tsp) toasted sesame oil</li>
+<li>Water for the steamer, about 2.5 cm (1 inch) deep or as much as the rack allows without touching the dish</li>
+</ul>
+<h3>For the Garnish</h3>
+<ul>
+<li>1 scallion, thinly sliced</li>
+<li>10 ml (2 tsp) light soy sauce, optional</li>
+</ul>
+<p><strong>Substitutions:</strong></p>
+<ul>
+<li>Unsalted chicken stock → the same volume of water for a milder custard.</li>
+</ul></div>
+<h2 class="sec">Equipment</h2><div class="panel"><ul>
+<li>Liquid measuring cup, mixing bowl, and whisk</li>
+<li>Fine-mesh strainer</li>
+<li>Shallow 9-inch heatproof pie plate</li>
+<li>Wide pot or wok with a tight-fitting lid and a steamer rack</li>
+<li>Instant-read thermometer and dry oven mitts</li>
+</ul></div>
+<h2 class="sec">Instructions</h2><div class="substep">Preparation (Active time: 7 min)</div><div class="step"><div class="step-num">1</div><div class="step-txt"><strong>Set up the steamer:</strong> Put the rack in the pot and add water below the rack. Check that the plate fits with space around the edge for steam to circulate. Take the plate out, cover the pot, and bring the water to a boil.</div></div><div class="step"><div class="step-num">2</div><div class="step-txt"><strong>Mix and strain the eggs:</strong> Crack the eggs into a measuring cup and note their volume. Transfer them to the bowl, add the salt, and whisk for 1 minute until the yolks and whites are blended. Measure out the same volume each of water and stock, then whisk both into the eggs with the sesame oil. Strain into the pie plate and skim off any surface bubbles with a spoon.</div></div><div class="substep">Cooking (Active time: 2 min)</div><div class="step"><div class="step-num">3</div><div class="step-txt"><strong>Steam and rest:</strong> Set the plate on the rack over boiling water and cover the pot. Steam over high heat for 3 minutes, then turn off the heat. Keep the lid closed for 14 minutes. If the burner retains heat, move the pot to a cool burner.</div></div><div class="step"><div class="step-num">4</div><div class="step-txt"><strong>Check the center:</strong> Lift the lid away from you. The center should wobble gently as a whole and register at least 160°F (71°C). If it falls short, cover the pot, bring the water back to a steady simmer, and steam for 1–2 minutes at a time until the center reaches temperature.</div></div><div class="substep">Assembly &amp; Finishing</div><div class="step"><div class="step-num">5</div><div class="step-txt"><strong>Lift out the plate:</strong> Use dry oven mitts to move the plate to a heatproof surface.</div></div><div class="step"><div class="step-num">6</div><div class="step-txt"><strong>Garnish and serve:</strong> Scatter the scallion over the custard and drizzle with the light soy sauce, if using. Serve warm by the spoonful.</div></div>
+<h2 class="sec">Food Safety &amp; Storage</h2><ul>
+<li><strong>Minimum safe internal temperature:</strong> Cook the center of the custard to at least 160°F (71°C). Wash hands and utensils after contact with raw egg.</li>
+<li><strong>Storage:</strong> Refrigerate leftovers at 40°F (4°C) or below in a shallow covered container within 2 hours, or within 1 hour above 90°F (32°C). Use within 3 days.</li>
+<li><strong>Freezing:</strong> Skip freezing for best texture. The custard can seep water after thawing.</li>
+<li><strong>Reheating:</strong> Steam portions gently, covered, until the center reaches 165°F (74°C).</li>
+</ul><h2 class="sec">Serving Suggestions</h2><ul>
+<li>Serve with steamed rice and stir-fried baby bok choy.</li>
+<li>Bring the whole plate to the table with a serving spoon.</li>
+</ul><h2 class="sec">Scaling Notes</h2><p><strong>Half recipe (½×):</strong> Whisk 3 eggs together and measure out half by volume. Use a smaller shallow heatproof dish to keep the custard about as deep as in the full batch. Check the center with a thermometer.</p>
+<p><strong>Double recipe (2×):</strong> Divide between two shallow plates and steam in separate batches. Refrigerate the second plate while the first cooks.</p><h2 class="sec">Chef&#x27;s Notes</h2><ul>
+<li><strong>Sourcing:</strong> Chinese light soy sauce is the thinner everyday seasoning soy sauce. Check the stock and soy sauce labels for allergens if changing brands.</li>
+<li><strong>Make-ahead:</strong> Slice the scallion and refrigerate it in a covered container. Mix the eggs when the steamer is ready.</li>
+<li><strong>Variations:</strong> Leave the optional soy sauce on the table so each person can season their own serving.</li>
+<li><strong>Common pitfalls:</strong> A deep bowl slows the cooking at the center. Use a shallow plate and keep the lid on during the rest.</li>
+</ul><h2 class="sec">Sources</h2><p>Consulted 2026-12-12.</p>
+<ul>
+<li><a href="https://thewoksoflife.com/steamed-egg/">The Woks of Life, Steamed Eggs</a></li>
+<li><a href="https://redhousespice.com/chinese-steamed-eggs/">Red House Spice, Chinese Steamed Eggs</a></li>
+<li><a href="https://www.fda.gov/food/buy-store-serve-safe-food/what-you-need-know-about-egg-safety">FDA, What You Need to Know About Egg Safety</a></li>
+<li><a href="https://commons.wikimedia.org/wiki/File:ChineseSteamedEgg.jpg">Wikimedia Commons, Chinese Steamed Egg photograph</a></li>
+</ul>
+<hr />
+<p><strong>Version History:</strong></p>
+<ul>
+<li>v1 (2026-12-12): Initial recipe by @Codex</li>
+</ul>
+<p><strong>Credits:</strong></p>
+<ul>
+<li>Recipe development: @Codex, adapted from the sources above</li>
+<li>Testing: @Codex, written recipe validation</li>
+<li>Verification: @Coordinator</li>
+<li>Photography: Tam3415, <a href="https://commons.wikimedia.org/wiki/File:ChineseSteamedEgg.jpg">Chinese Steamed Egg</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>. The photo shows a three-color variation and may be resized in the HTML.</li>
+</ul>
+<hr />
+<p><strong>Recipe Location:</strong> <code>/Recipes/2026-12-12_chinese-steamed-eggs.md</code>\
+<strong>Images Location:</strong> <code>/Images/chinese-steamed-eggs/</code></p>
+<p class="footer">Chinese Steamed Eggs · 2026-12-12 &middot; AI Automation Recipes</p>
+</div>
+</body>
+</html>

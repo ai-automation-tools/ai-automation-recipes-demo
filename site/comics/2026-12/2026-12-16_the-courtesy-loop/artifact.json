@@ -1,0 +1,22 @@
+{
+  "schema": "ai-automation-recipes/artifact@1",
+  "recipe": "comics",
+  "recipe_version": "0.1.0",
+  "collection": "comics",
+  "title": "The Courtesy Loop",
+  "slug": "the-courtesy-loop",
+  "date": "2026-12-16",
+  "summary": "Two very polite self-driving cars meet at a four-way stop and neither will go first, until their passenger pays for rudeness.",
+  "files": {
+    "main": "script.md"
+  },
+  "fields": {
+    "series": "Artificial Inconvenience",
+    "characters": "Milo, two self-driving cars",
+    "setting": "A suburban four-way intersection",
+    "humor_type": "Dry satire"
+  },
+  "generator": {
+    "note": "Sample from an earlier run of this recipe"
+  }
+}

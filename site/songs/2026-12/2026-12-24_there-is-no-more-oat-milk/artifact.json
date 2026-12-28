@@ -1,0 +1,22 @@
+{
+  "schema": "ai-automation-recipes/artifact@1",
+  "recipe": "song-generator",
+  "recipe_version": "0.1.0",
+  "collection": "songs",
+  "title": "There Is No More Oat Milk",
+  "slug": "there-is-no-more-oat-milk",
+  "date": "2026-12-24",
+  "summary": "A sad-indie ballad, sung completely straight, about finding the empty oat milk carton put back in the fridge.",
+  "files": {
+    "main": "there-is-no-more-oat-milk_lyrics.md"
+  },
+  "fields": {
+    "genre": "comedy indie / modern sad-indie",
+    "mood": "earnest, bereft",
+    "key": "A minor",
+    "tempo": "84 BPM"
+  },
+  "generator": {
+    "note": "Sample from an earlier run of this recipe"
+  }
+}
