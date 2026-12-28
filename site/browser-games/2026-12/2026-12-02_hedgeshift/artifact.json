@@ -1,0 +1,21 @@
+{
+  "schema": "ai-automation-recipes/artifact@1",
+  "recipe": "browser-game",
+  "recipe_version": "0.1.0",
+  "collection": "browser-games",
+  "title": "Hedgeshift",
+  "slug": "hedgeshift",
+  "date": "2026-12-02",
+  "summary": "Run a hedge maze to the exit before the clock runs out while the walls you memorised flip, with a Warden hunting you from level 3.",
+  "files": {
+    "main": "index.html"
+  },
+  "fields": {
+    "genre": "maze",
+    "game": "Hedgeshift",
+    "cdn_deps": "none"
+  },
+  "generator": {
+    "note": "Sample from an earlier run of this recipe"
+  }
+}

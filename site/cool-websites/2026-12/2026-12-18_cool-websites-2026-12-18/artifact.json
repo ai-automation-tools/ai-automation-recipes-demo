@@ -1,0 +1,20 @@
+{
+  "schema": "ai-automation-recipes/artifact@1",
+  "recipe": "cool-websites",
+  "recipe_version": "0.1.0",
+  "collection": "cool-websites",
+  "title": "Cool Websites",
+  "slug": "cool-websites-2026-12-18",
+  "date": "2026-12-18",
+  "summary": "35 sites worth bookmarking, from an in-browser PDF editor to a driving simulator with local radio, each with a short note on why to visit.",
+  "files": {
+    "main": "cool-websites-2026-12-18.md"
+  },
+  "fields": {
+    "stream": "cool-websites",
+    "itemNoun": "websites"
+  },
+  "generator": {
+    "note": "Sample from an earlier run of this recipe"
+  }
+}

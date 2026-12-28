@@ -1,0 +1,22 @@
+{
+  "schema": "ai-automation-recipes/artifact@1",
+  "recipe": "wallpaper-packs",
+  "recipe_version": "0.1.0",
+  "collection": "wallpaper-packs",
+  "title": "Neon Tech Grid",
+  "slug": "neon-tech-grid",
+  "date": "2026-12-06",
+  "summary": "Glowing wireframe solids and circuit traces over a grid horizon, as a desktop and phone wallpaper pair.",
+  "files": {
+    "main": "prompt.md"
+  },
+  "fields": {
+    "theme": "Neon Tech Grid",
+    "categories": "Tech, Abstract, Modern, Dark",
+    "render_style": "digital-art",
+    "resolution": "3072x1728 desktop, 1728x3072 mobile"
+  },
+  "generator": {
+    "note": "Sample from an earlier run of this recipe"
+  }
+}

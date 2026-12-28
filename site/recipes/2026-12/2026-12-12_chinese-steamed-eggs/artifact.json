@@ -1,0 +1,17 @@
+{
+  "schema": "ai-automation-recipes/artifact@1",
+  "recipe": "family-recipe",
+  "recipe_version": "0.1.0",
+  "collection": "recipes",
+  "title": "Chinese Steamed Eggs",
+  "slug": "chinese-steamed-eggs",
+  "date": "2026-12-12",
+  "summary": "A savory Chinese custard of eggs steamed with water and stock and finished with soy sauce, with a Cook's Card for the stove.",
+  "files": {
+    "main": "recipe.md"
+  },
+  "fields": {},
+  "generator": {
+    "note": "Sample from an earlier run of this recipe"
+  }
+}

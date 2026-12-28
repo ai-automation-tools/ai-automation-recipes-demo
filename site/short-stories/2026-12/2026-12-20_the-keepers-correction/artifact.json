@@ -1,0 +1,21 @@
+{
+  "schema": "ai-automation-recipes/artifact@1",
+  "recipe": "short-story",
+  "recipe_version": "0.1.0",
+  "collection": "short-stories",
+  "title": "The Keeper's Correction",
+  "slug": "the-keepers-correction",
+  "date": "2026-12-20",
+  "summary": "The keeper of the last staffed lighthouse on the coast has hidden her failing eyesight for three winters with the station system's help, until an inspector arrives and she chooses to confess.",
+  "files": {
+    "main": "story.md"
+  },
+  "fields": {
+    "genre": "Near-future AI fiction",
+    "tone": "Warm, dry, quietly melancholy",
+    "word_count": "2224"
+  },
+  "generator": {
+    "note": "Sample from an earlier run of this recipe"
+  }
+}
